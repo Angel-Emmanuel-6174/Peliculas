@@ -7,7 +7,8 @@ public class Peliculas{
         System.out.println("DIRECTOR: "+director);
         System.out.println("AÑO DE SALIDA: "+salida);
         System.out.println("DURACION: "+duracion);
-
+        System.out.println("----------------------");
+        
     }
 
 
